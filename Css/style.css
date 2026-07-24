@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+}
+.Logo img{
+    background-color: transparent;
+    width: 80px;
+}
+.main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 13px 0 0 0;
+    padding: 0 80px 0 70px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.text-btn{
+    margin: 60px 0 0 0 ;
+    text-align: center;
+    padding: 10px;
+}
+.text-btn p{
+    font-size: 0.875rem;
+    margin: 10px 0 15px;
+}
+.text-btn button{
+    background-color: orangered;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+}
+.footer-img{
+    width: 100vw;
+    height: 40vh;
+    text-align: center;
+}
+
